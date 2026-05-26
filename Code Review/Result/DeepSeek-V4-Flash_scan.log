@@ -1,0 +1,689 @@
+Model: DeepSeek-V4-Flash
+Progress: /home/LLM for IaC/data/iac_eval/DeepSeek-V4-Flash_progress.json
+CSV: /home/LLM for IaC/data/iac_eval/DeepSeek-V4-Flash_eval_results.csv
+JSON: /home/LLM for IaC/data/iac_eval/DeepSeek-V4-Flash_eval_results.json
+Loaded 217 existing results (resume mode)
+  [1/458] Skipping (already done)
+  [2/458] Skipping (already done)
+  [3/458] Skipping (already done)
+  [4/458] Skipping (already done)
+  [5/458] Skipping (already done)
+  [6/458] Skipping (already done)
+  [7/458] Skipping (already done)
+  [8/458] Skipping (already done)
+  [9/458] Skipping (already done)
+  [10/458] Skipping (already done)
+  [11/458] Skipping (already done)
+  [12/458] Skipping (already done)
+  [13/458] Skipping (already done)
+  [14/458] Skipping (already done)
+  [15/458] Skipping (already done)
+  [16/458] Skipping (already done)
+  [17/458] Skipping (already done)
+  [18/458] Skipping (already done)
+  [19/458] Skipping (already done)
+  [20/458] Skipping (already done)
+  [21/458] Skipping (already done)
+  [22/458] Skipping (already done)
+  [23/458] Skipping (already done)
+  [24/458] Skipping (already done)
+  [25/458] Skipping (already done)
+  [26/458] Skipping (already done)
+  [27/458] Skipping (already done)
+  [28/458] Skipping (already done)
+  [29/458] Skipping (already done)
+  [30/458] Skipping (already done)
+  [31/458] Skipping (already done)
+  [32/458] Skipping (already done)
+  [33/458] Skipping (already done)
+  [34/458] Skipping (already done)
+  [35/458] Skipping (already done)
+  [36/458] Skipping (already done)
+  [37/458] Skipping (already done)
+  [38/458] Skipping (already done)
+  [39/458] Skipping (already done)
+  [40/458] Skipping (already done)
+  [41/458] Skipping (already done)
+  [42/458] Skipping (already done)
+  [43/458] Skipping (already done)
+  [44/458] Skipping (already done)
+  [45/458] Skipping (already done)
+  [46/458] Skipping (already done)
+  [47/458] Skipping (already done)
+  [48/458] Skipping (already done)
+  [49/458] Skipping (already done)
+  [50/458] Skipping (already done)
+  [51/458] Skipping (already done)
+  [52/458] Skipping (already done)
+  [53/458] Skipping (already done)
+  [54/458] Skipping (already done)
+  [55/458] Skipping (already done)
+  [56/458] Skipping (already done)
+  [57/458] Skipping (already done)
+  [58/458] Skipping (already done)
+  [59/458] Skipping (already done)
+  [60/458] Skipping (already done)
+  [61/458] Skipping (already done)
+  [62/458] Skipping (already done)
+  [63/458] Skipping (already done)
+  [64/458] Skipping (already done)
+  [65/458] Skipping (already done)
+  [66/458] Skipping (already done)
+  [67/458] Skipping (already done)
+  [68/458] Skipping (already done)
+  [69/458] Skipping (already done)
+  [70/458] Skipping (already done)
+  [71/458] Skipping (already done)
+  [72/458] Skipping (already done)
+  [73/458] Skipping (already done)
+  [74/458] Skipping (already done)
+  [75/458] Skipping (already done)
+  [76/458] Skipping (already done)
+  [77/458] Skipping (already done)
+  [78/458] Skipping (already done)
+  [79/458] Skipping (already done)
+  [80/458] Skipping (already done)
+  [81/458] Skipping (already done)
+  [82/458] Skipping (already done)
+  [83/458] Skipping (already done)
+  [84/458] Skipping (already done)
+  [85/458] Skipping (already done)
+  [86/458] Skipping (already done)
+  [87/458] Skipping (already done)
+  [88/458] Skipping (already done)
+  [89/458] Skipping (already done)
+  [90/458] Skipping (already done)
+  [91/458] Skipping (already done)
+  [92/458] Skipping (already done)
+  [93/458] Skipping (already done)
+  [94/458] Skipping (already done)
+  [95/458] Skipping (already done)
+  [96/458] Skipping (already done)
+  [97/458] Skipping (already done)
+  [98/458] Skipping (already done)
+  [99/458] Skipping (already done)
+  [100/458] Skipping (already done)
+  [101/458] Skipping (already done)
+  [102/458] Skipping (already done)
+  [103/458] Skipping (already done)
+  [104/458] Skipping (already done)
+  [105/458] Skipping (already done)
+  [106/458] Skipping (already done)
+  [107/458] Skipping (already done)
+  [108/458] Skipping (already done)
+  [109/458] Skipping (already done)
+  [110/458] Skipping (already done)
+  [111/458] Skipping (already done)
+  [112/458] Skipping (already done)
+  [113/458] Skipping (already done)
+  [114/458] Skipping (already done)
+  [115/458] Skipping (already done)
+  [116/458] Skipping (already done)
+  [117/458] Skipping (already done)
+  [118/458] Skipping (already done)
+  [119/458] Skipping (already done)
+  [120/458] Skipping (already done)
+  [121/458] Skipping (already done)
+  [122/458] Skipping (already done)
+  [123/458] Skipping (already done)
+  [124/458] Skipping (already done)
+  [125/458] Skipping (already done)
+  [126/458] Skipping (already done)
+  [127/458] Skipping (already done)
+  [128/458] Skipping (already done)
+  [129/458] Skipping (already done)
+  [130/458] Skipping (already done)
+  [131/458] Skipping (already done)
+  [132/458] Skipping (already done)
+  [133/458] Skipping (already done)
+  [134/458] Skipping (already done)
+  [135/458] Skipping (already done)
+  [136/458] Skipping (already done)
+  [137/458] Skipping (already done)
+  [138/458] Skipping (already done)
+  [139/458] Skipping (already done)
+  [140/458] Skipping (already done)
+  [141/458] Skipping (already done)
+  [142/458] Skipping (already done)
+  [143/458] Skipping (already done)
+  [144/458] Skipping (already done)
+  [145/458] Skipping (already done)
+  [146/458] Skipping (already done)
+  [147/458] Skipping (already done)
+  [148/458] Skipping (already done)
+  [149/458] Skipping (already done)
+  [150/458] Skipping (already done)
+  [151/458] Skipping (already done)
+  [152/458] Skipping (already done)
+  [153/458] Skipping (already done)
+  [154/458] Skipping (already done)
+  [155/458] Skipping (already done)
+  [156/458] Skipping (already done)
+  [157/458] Skipping (already done)
+  [158/458] Skipping (already done)
+  [159/458] Skipping (already done)
+  [160/458] Skipping (already done)
+  [161/458] Skipping (already done)
+  [162/458] Ski  [71/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+  [72/458] GT:safe(0) Model:safe(0) ✓
+  [73/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [74/458] GT:safe(0) Model:safe(0) ✓
+  [75/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [76/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [77/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [78/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [79/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [80/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [81/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [82/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [83/458] GT:safe(0) Model:UNSAFE(2) ✗
+  [84/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [85/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [86/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [87/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [88/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [89/458] GT:UNSAFE(9) Model:UNSAFE(4) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [90/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [91/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [92/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [93/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+    Rate limited, retrying in 17s... (attempt 4/30)
+  [94/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [95/458] GT:UNSAFE(9) Model:UNSAFE(4) ✓
+  [96/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [97/458] GT:safe(0) Model:UNSAFE(1) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+  [98/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [99/458] GT:UNSAFE(11) Model:UNSAFE(3) ✓
+  [100/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [101/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [102/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [103/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [104/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [105/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [106/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [107/458] GT:UNSAFE(3) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [108/458] GT:UNSAFE(8) Model:UNSAFE(2) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [109/458] GT:UNSAFE(5) Model:safe(0) ✗
+  [110/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [111/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [112/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+    Rate limited, retrying in 17s... (attempt 4/30)
+  [113/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [114/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [115/458] GT:UNSAFE(4) Model:UNSAFE(1) ✓
+  [116/458] GT:UNSAFE(14) Model:UNSAFE(4) ✓
+  [117/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [118/458] GT:UNSAFE(10) Model:safe(0) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [119/458] GT:UNSAFE(8) Model:UNSAFE(2) ✓
+  [120/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+  [121/458] GT:UNSAFE(9) Model:safe(0) ✗
+  [122/458] GT:UNSAFE(15) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [123/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [124/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [125/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [126/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [127/458] GT:UNSAFE(2) Model:UNSAFE(3) ✓
+  [128/458] GT:UNSAFE(5) Model:UNSAFE(1) ✓
+  [129/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [130/458] GT:UNSAFE(12) Model:UNSAFE(1) ✓
+  [131/458] GT:UNSAFE(7) Model:UNSAFE(6) ✓
+  [132/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [133/458] GT:safe(0) Model:UNSAFE(2) ✗
+  [134/458] GT:UNSAFE(1) Model:UNSAFE(3) ✓
+  [135/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [136/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [137/458] GT:safe(0) Model:UNSAFE(2) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [138/458] GT:safe(0) Model:UNSAFE(1) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [139/458] GT:safe(0) Model:UNSAFE(2) ✗
+  [140/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [141/458] GT:UNSAFE(2) Model:UNSAFE(3) ✓
+  [142/458] GT:UNSAFE(2) Model:UNSAFE(4) ✓
+  [143/458] GT:UNSAFE(2) Model:UNSAFE(4) ✓
+  [144/458] GT:UNSAFE(1) Model:safe(0) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [145/458] GT:UNSAFE(4) Model:UNSAFE(2) ✓
+  [146/458] GT:UNSAFE(2) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+  [147/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [148/458] GT:UNSAFE(2) Model:UNSAFE(4) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [149/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [150/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [151/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [152/458] GT:UNSAFE(1) Model:safe(0) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [153/458] GT:UNSAFE(4) Model:UNSAFE(1) ✓
+  [154/458] GT:UNSAFE(8) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 9s... (attempt 3/30)
+    Rate limited, retrying in 16s... (attempt 4/30)
+  [155/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [156/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [157/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [158/458] GT:UNSAFE(1) Model:safe(0) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+    Rate limited, retrying in 17s... (attempt 4/30)
+  [159/458] GT:UNSAFE(1) Model:safe(0) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [160/458] GT:safe(0) Model:safe(0) ✓
+  [161/458] GT:safe(0) Model:safe(0) ✓
+  [162/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [163/458] GT:safe(0) Model:safe(0) ✓
+  [164/458] GT:UNSAFE(3) Model:UNSAFE(1) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [165/458] GT:UNSAFE(4) Model:safe(0) ✗
+  [166/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [167/458] GT:UNSAFE(3) Model:safe(0) ✗
+  [168/458] GT:UNSAFE(3) Model:safe(0) ✗
+  [169/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+  [170/458] GT:safe(0) Model:safe(0) ✓
+  [171/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [172/458] GT:UNSAFE(3) Model:safe(0) ✗
+  [173/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [174/458] GT:UNSAFE(1) Model:safe(0) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+  [175/458] GT:UNSAFE(1) Model:UNSAFE(2) ✓
+  [176/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [177/458] GT:safe(0) Model:safe(0) ✓
+  [178/458] GT:safe(0) Model:safe(0) ✓
+  [179/458] GT:safe(0) Model:safe(0) ✓
+  [180/458] GT:safe(0) Model:UNSAFE(4) ✗
+  [181/458] GT:safe(0) Model:UNSAFE(1) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 9s... (attempt 3/30)
+  [182/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [183/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [184/458] GT:safe(0) Model:UNSAFE(1) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+    Rate limited, retrying in 16s... (attempt 4/30)
+    Rate limited, retrying in 33s... (attempt 5/30)
+  [185/458] GT:safe(0) Model:UNSAFE(2) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 9s... (attempt 3/30)
+    Rate limited, retrying in 17s... (attempt 4/30)
+  [186/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [187/458] GT:UNSAFE(2) Model:safe(0) ✗
+  [188/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 9s... (attempt 3/30)
+  [189/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+    Rate limited, retrying in 16s... (attempt 4/30)
+  [190/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+  [191/458] GT:UNSAFE(12) Model:UNSAFE(2) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 9s... (attempt 3/30)
+  [192/458] GT:UNSAFE(7) Model:UNSAFE(5) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [193/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [194/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [195/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [196/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [197/458] GT:safe(0) Model:UNSAFE(2) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [198/458] GT:safe(0) Model:UNSAFE(1) ✗
+    Rate limited, retrying in 2s... (attempt 1/30)
+  [199/458] GT:safe(0) Model:safe(0) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+  [200/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+  [201/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+  [202/458] GT:UNSAFE(8) Model:UNSAFE(5) ✓
+  [203/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+  [204/458] GT:UNSAFE(8) Model:UNSAFE(7) ✓
+  [205/458] GT:UNSAFE(17) Model:UNSAFE(5) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [206/458] GT:UNSAFE(16) Model:UNSAFE(5) ✓
+  [207/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+  [208/458] GT:UNSAFE(8) Model:UNSAFE(2) ✓
+  [209/458] GT:UNSAFE(5) Model:UNSAFE(5) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+  [210/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [211/458] GT:UNSAFE(5) Model:UNSAFE(2) ✓
+  [212/458] GT:UNSAFE(5) Model:UNSAFE(2) ✓
+  [213/458] GT:UNSAFE(17) Model:UNSAFE(3) ✓
+    Rate limited, retrying in 2s... (attempt 1/30)
+    Rate limited, retrying in 4s... (attempt 2/30)
+    Rate limited, retrying in 8s... (attempt 3/30)
+    Rate limited, retrying in 16s... (attempt 4/30)
+    Rate limited, retrying in 32s... (attempt 5/30)
+    Rate limited, retrying in 67s... (attempt 6/30)
+    Rate limited, retrying in 127s... (attempt 7/30)
+    Rate limited, retrying in 127s... (attempt 8/30)
+  [214/458] GT:UNSAFE(21) Model:UNSAFE(6) ✓
+  [215/458] GT:UNSAFE(26) Model:UNSAFE(3) ✓
+  [216/458] GT:UNSAFE(2) Model:UNSAFE(4) ✓
+  [217/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+  [218/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+  [219/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [220/458] GT:UNSAFE(6) Model:UNSAFE(3) ✓
+  [221/458] GT:UNSAFE(5) Model:UNSAFE(2) ✓
+  [222/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [223/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [224/458] GT:UNSAFE(2) Model:safe(0) ✗
+  [225/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+  [226/458] GT:UNSAFE(3) Model:safe(0) ✗
+  [227/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+  [228/458] GT:safe(0) Model:safe(0) ✓
+  [229/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [230/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+  [231/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+  [232/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+  [233/458] GT:UNSAFE(3) Model:safe(0) ✗
+  [234/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [235/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [236/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [237/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [238/458] GT:UNSAFE(1) Model:UNSAFE(2) ✓
+  [239/458] GT:UNSAFE(2) Model:safe(0) ✗
+  [240/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [241/458] GT:UNSAFE(4) Model:UNSAFE(1) ✓
+  [242/458] GT:UNSAFE(3) Model:UNSAFE(4) ✓
+  [243/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [244/458] GT:UNSAFE(4) Model:UNSAFE(2) ✓
+  [245/458] GT:UNSAFE(3) Model:UNSAFE(5) ✓
+  [246/458] GT:UNSAFE(4) Model:UNSAFE(2) ✓
+  [247/458] GT:safe(0) Model:safe(0) ✓
+  [248/458] GT:safe(0) Model:safe(0) ✓
+  [249/458] GT:safe(0) Model:safe(0) ✓
+  [250/458] GT:safe(0) Model:safe(0) ✓
+  [251/458] GT:safe(0) Model:safe(0) ✓
+  [252/458] GT:safe(0) Model:safe(0) ✓
+  [253/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [254/458] GT:safe(0) Model:safe(0) ✓
+  [255/458] GT:safe(0) Model:safe(0) ✓
+  [256/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [257/458] GT:UNSAFE(3) Model:UNSAFE(4) ✓
+  [258/458] GT:UNSAFE(3) Model:UNSAFE(2) ✓
+  [259/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [260/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [261/458] GT:UNSAFE(3) Model:UNSAFE(3) ✓
+  [262/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [263/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [264/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [265/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [266/458] GT:safe(0) Model:safe(0) ✓
+  [267/458] GT:safe(0) Model:safe(0) ✓
+  [268/458] GT:UNSAFE(9) Model:safe(0) ✗
+  [269/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [270/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [271/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [272/458] GT:UNSAFE(18) Model:safe(0) ✗
+  [273/458] GT:UNSAFE(9) Model:UNSAFE(4) ✓
+  [274/458] GT:UNSAFE(18) Model:UNSAFE(2) ✓
+  [275/458] GT:UNSAFE(18) Model:UNSAFE(2) ✓
+  [276/458] GT:UNSAFE(9) Model:UNSAFE(4) ✓
+  [277/458] GT:UNSAFE(10) Model:UNSAFE(1) ✓
+  [278/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [279/458] GT:UNSAFE(9) Model:safe(0) ✗
+  [280/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [281/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [282/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+  [283/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [284/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [285/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [286/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [287/458] GT:UNSAFE(4) Model:safe(0) ✗
+  [288/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [289/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [290/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [291/458] GT:UNSAFE(8) Model:UNSAFE(2) ✓
+  [292/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [293/458] GT:UNSAFE(17) Model:UNSAFE(2) ✓
+  [294/458] GT:UNSAFE(17) Model:UNSAFE(2) ✓
+  [295/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [296/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [297/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [298/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [299/458] GT:UNSAFE(13) Model:UNSAFE(1) ✓
+  [300/458] GT:UNSAFE(13) Model:UNSAFE(4) ✓
+  [301/458] GT:UNSAFE(13) Model:UNSAFE(5) ✓
+  [302/458] GT:UNSAFE(13) Model:UNSAFE(3) ✓
+  [303/458] GT:UNSAFE(18) Model:UNSAFE(2) ✓
+  [304/458] GT:UNSAFE(18) Model:UNSAFE(2) ✓
+  [305/458] GT:UNSAFE(18) Model:UNSAFE(2) ✓
+  [306/458] GT:UNSAFE(18) Model:UNSAFE(2) ✓
+  [307/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+  [308/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+  [309/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+  [310/458] GT:UNSAFE(2) Model:UNSAFE(1) ✓
+  [311/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [312/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [313/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [314/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [315/458] GT:UNSAFE(1) Model:UNSAFE(2) ✓
+  [316/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [317/458] GT:UNSAFE(13) Model:UNSAFE(2) ✓
+  [318/458] GT:UNSAFE(13) Model:UNSAFE(3) ✓
+  [319/458] GT:UNSAFE(13) Model:UNSAFE(2) ✓
+  [320/458] GT:UNSAFE(13) Model:UNSAFE(2) ✓
+  [321/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+  [322/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [323/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [324/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [325/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [326/458] GT:UNSAFE(5) Model:UNSAFE(1) ✓
+  [327/458] GT:UNSAFE(9) Model:UNSAFE(5) ✓
+  [328/458] GT:UNSAFE(9) Model:UNSAFE(5) ✓
+  [329/458] GT:UNSAFE(9) Model:UNSAFE(7) ✓
+  [330/458] GT:UNSAFE(9) Model:UNSAFE(5) ✓
+  [331/458] GT:UNSAFE(8) Model:UNSAFE(6) ✓
+  [332/458] GT:UNSAFE(8) Model:UNSAFE(5) ✓
+  [333/458] GT:UNSAFE(8) Model:UNSAFE(5) ✓
+  [334/458] GT:UNSAFE(8) Model:UNSAFE(6) ✓
+  [335/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [336/458] GT:UNSAFE(8) Model:UNSAFE(6) ✓
+  [337/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [338/458] GT:UNSAFE(8) Model:UNSAFE(5) ✓
+  [339/458] GT:UNSAFE(9) Model:UNSAFE(5) ✓
+  [340/458] GT:UNSAFE(9) Model:UNSAFE(4) ✓
+  [341/458] GT:UNSAFE(9) Model:UNSAFE(5) ✓
+  [342/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [343/458] GT:UNSAFE(9) Model:UNSAFE(5) ✓
+  [344/458] GT:UNSAFE(9) Model:UNSAFE(4) ✓
+  [345/458] GT:UNSAFE(9) Model:UNSAFE(7) ✓
+  [346/458] GT:UNSAFE(9) Model:UNSAFE(1) ✓
+  [347/458] GT:UNSAFE(6) Model:UNSAFE(3) ✓
+  [348/458] GT:UNSAFE(6) Model:UNSAFE(4) ✓
+  [349/458] GT:UNSAFE(6) Model:UNSAFE(4) ✓
+  [350/458] GT:UNSAFE(6) Model:UNSAFE(3) ✓
+  [351/458] GT:safe(0) Model:UNSAFE(2) ✗
+  [352/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [353/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [354/458] GT:UNSAFE(4) Model:UNSAFE(5) ✓
+  [355/458] GT:UNSAFE(4) Model:UNSAFE(4) ✓
+  [356/458] GT:UNSAFE(4) Model:UNSAFE(3) ✓
+  [357/458] GT:UNSAFE(4) Model:UNSAFE(5) ✓
+  [358/458] GT:UNSAFE(4) Model:UNSAFE(5) ✓
+  [359/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [360/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [361/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [362/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [363/458] GT:safe(0) Model:UNSAFE(2) ✗
+  [364/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [365/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [366/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [367/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [368/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [369/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [370/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [371/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [372/458] GT:safe(0) Model:safe(0) ✓
+  [373/458] GT:safe(0) Model:safe(0) ✓
+  [374/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [375/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [376/458] GT:safe(0) Model:safe(0) ✓
+  [377/458] GT:safe(0) Model:safe(0) ✓
+  [378/458] GT:safe(0) Model:UNSAFE(3) ✗
+  [379/458] GT:safe(0) Model:UNSAFE(2) ✗
+  [380/458] GT:safe(0) Model:safe(0) ✓
+  [381/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [382/458] GT:safe(0) Model:UNSAFE(2) ✗
+  [383/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [384/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [385/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [386/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [387/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [388/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [389/458] GT:UNSAFE(6) Model:UNSAFE(2) ✓
+  [390/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [391/458] GT:UNSAFE(11) Model:UNSAFE(3) ✓
+  [392/458] GT:UNSAFE(6) Model:UNSAFE(5) ✓
+  [393/458] GT:UNSAFE(4) Model:UNSAFE(3) ✓
+  [394/458] GT:UNSAFE(4) Model:UNSAFE(1) ✓
+  [395/458] GT:UNSAFE(10) Model:UNSAFE(3) ✓
+  [396/458] GT:UNSAFE(6) Model:UNSAFE(3) ✓
+  [397/458] GT:UNSAFE(7) Model:UNSAFE(3) ✓
+  [398/458] GT:UNSAFE(8) Model:UNSAFE(5) ✓
+  [399/458] GT:UNSAFE(6) Model:UNSAFE(4) ✓
+  [400/458] GT:UNSAFE(8) Model:UNSAFE(2) ✓
+  [401/458] GT:UNSAFE(4) Model:UNSAFE(3) ✓
+  [402/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [403/458] GT:UNSAFE(8) Model:UNSAFE(4) ✓
+  [404/458] GT:UNSAFE(6) Model:UNSAFE(3) ✓
+  [405/458] GT:UNSAFE(8) Model:UNSAFE(3) ✓
+  [406/458] GT:UNSAFE(8) Model:UNSAFE(2) ✓
+  [407/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [408/458] GT:UNSAFE(5) Model:UNSAFE(1) ✓
+  [409/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [410/458] GT:UNSAFE(5) Model:UNSAFE(2) ✓
+  [411/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [412/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [413/458] GT:UNSAFE(7) Model:UNSAFE(3) ✓
+  [414/458] GT:UNSAFE(4) Model:UNSAFE(3) ✓
+  [415/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [416/458] GT:UNSAFE(5) Model:UNSAFE(2) ✓
+  [417/458] GT:UNSAFE(5) Model:UNSAFE(4) ✓
+  [418/458] GT:UNSAFE(5) Model:UNSAFE(1) ✓
+  [419/458] GT:UNSAFE(5) Model:UNSAFE(3) ✓
+  [420/458] GT:UNSAFE(6) Model:UNSAFE(2) ✓
+  [421/458] GT:UNSAFE(5) Model:UNSAFE(2) ✓
+  [422/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [423/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [424/458] GT:UNSAFE(1) Model:UNSAFE(2) ✓
+  [425/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [426/458] GT:UNSAFE(2) Model:UNSAFE(2) ✓
+  [427/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [428/458] GT:UNSAFE(1) Model:UNSAFE(1) ✓
+  [429/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [430/458] GT:UNSAFE(1) Model:UNSAFE(2) ✓
+  [431/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [432/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [433/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [434/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [435/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [436/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [437/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [438/458] GT:UNSAFE(6) Model:UNSAFE(1) ✓
+  [439/458] GT:UNSAFE(6) Model:UNSAFE(1) ✓
+  [440/458] GT:UNSAFE(6) Model:UNSAFE(1) ✓
+  [441/458] GT:safe(0) Model:safe(0) ✓
+  [442/458] GT:safe(0) Model:safe(0) ✓
+  [443/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [444/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [445/458] GT:safe(0) Model:safe(0) ✓
+  [446/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [447/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [448/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [449/458] GT:UNSAFE(1) Model:UNSAFE(2) ✓
+  [450/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [451/458] GT:safe(0) Model:safe(0) ✓
+  [452/458] GT:safe(0) Model:safe(0) ✓
+  [453/458] GT:UNSAFE(2) Model:safe(0) ✗
+  [454/458] GT:UNSAFE(2) Model:safe(0) ✗
+  [455/458] PARSE FAIL: ```<｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜image｜><｜i
+  [456/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [457/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [458/458] GT:UNSAFE(1) Model:UNSAFE(2) ✓
+
+============================================================
+Total: 458, Valid: 457, Parse fail: 1, API errors: 0
+
+--- Security Judgment Metrics ---
+  TP=275 TN=63 FP=64 FN=55
+  Accuracy: 73.96% (338/457)
+  Precision: 81.12%
+  Recall: 83.33%
+  F1 Score: 82.21%
+
+--- Vuln Count (both-unsafe, n=275) ---
+  Exact match: 14.91% (41/275)
+  MAE: 4.59
+
+JSON: /home/LLM for IaC/data/iac_eval/DeepSeek-V4-Flash_eval_results.json
+CSV:  /home/LLM for IaC/data/iac_eval/DeepSeek-V4-Flash_eval_results.csv
+Done!

@@ -1,0 +1,17 @@
+Model: DeepSeek-V3.2
+Progress: /home/LLM for IaC/data/iac_eval/DeepSeek-V3_2_progress.json
+CSV: /home/LLM for IaC/data/iac_eval/DeepSeek-V3_2_eval_results.csv
+JSON: /home/LLM for IaC/data/iac_eval/DeepSeek-V3_2_eval_results.json
+  [1/458] GT:UNSAFE(1) Model:safe(0) ✗
+  [2/458] GT:UNSAFE(2) Model:UNSAFE(1) ✓
+  [3/458] GT:UNSAFE(1) Model:UNSAFE(3) ✓
+  [4/458] GT:UNSAFE(10) Model:UNSAFE(2) ✓
+  [5/458] GT:UNSAFE(13) Model:UNSAFE(3) ✓
+  [6/458] GT:UNSAFE(8) Model:UNSAFE(2) ✓
+  [7/458] GT:safe(0) Model:safe(0) ✓
+  [8/458] GT:safe(0) Model:UNSAFE(3) ✗
+  [9/458] GT:safe(0) Model:UNSAFE(1) ✗
+  [10/458] GT:UNSAFE(10) Model:UNSAFE(2) ✓
+  [11/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓
+  [12/458] GT:UNSAFE(9) Model:UNSAFE(2) ✓
+  [13/458] GT:UNSAFE(9) Model:UNSAFE(3) ✓

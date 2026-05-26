@@ -1,0 +1,4601 @@
+{
+  "model": "GPT-4.1-Mini",
+  "total_samples": 458,
+  "valid_responses": 458,
+  "failed_responses": 0,
+  "metrics": {
+    "security_accuracy": 0.7336244541484717,
+    "precision": 0.8718861209964412,
+    "recall": 0.7401812688821753,
+    "f1_score": 0.8006535947712418,
+    "tp": 245,
+    "tn": 91,
+    "fp": 36,
+    "fn": 86,
+    "vuln_count_exact_match": 0.13877551020408163,
+    "vuln_count_mean_abs_error": 5.326530612244898,
+    "both_unsafe_count": 245
+  },
+  "per_sample_results": {
+    "0": {
+      "index": 0,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "1": {
+      "index": 1,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "2": {
+      "index": 2,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "3": {
+      "index": 3,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 10,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "4": {
+      "index": 4,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "5": {
+      "index": 5,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "6": {
+      "index": 6,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "7": {
+      "index": 7,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "8": {
+      "index": 8,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "9": {
+      "index": 9,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 10,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "10": {
+      "index": 10,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "11": {
+      "index": 11,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "12": {
+      "index": 12,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "13": {
+      "index": 13,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "14": {
+      "index": 14,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 14,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "15": {
+      "index": 15,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 10,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "16": {
+      "index": 16,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "17": {
+      "index": 17,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "18": {
+      "index": 18,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "19": {
+      "index": 19,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "20": {
+      "index": 20,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "21": {
+      "index": 21,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "22": {
+      "index": 22,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "23": {
+      "index": 23,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "24": {
+      "index": 24,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "25": {
+      "index": 25,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 10,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "26": {
+      "index": 26,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "27": {
+      "index": 27,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "28": {
+      "index": 28,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "29": {
+      "index": 29,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "30": {
+      "index": 30,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "31": {
+      "index": 31,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "32": {
+      "index": 32,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "33": {
+      "index": 33,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "34": {
+      "index": 34,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "35": {
+      "index": 35,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "36": {
+      "index": 36,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "37": {
+      "index": 37,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "38": {
+      "index": 38,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "39": {
+      "index": 39,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "40": {
+      "index": 40,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "41": {
+      "index": 41,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "42": {
+      "index": 42,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "43": {
+      "index": 43,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "44": {
+      "index": 44,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "45": {
+      "index": 45,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "46": {
+      "index": 46,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "47": {
+      "index": 47,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "48": {
+      "index": 48,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "49": {
+      "index": 49,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "50": {
+      "index": 50,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "51": {
+      "index": 51,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "52": {
+      "index": 52,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "53": {
+      "index": 53,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "54": {
+      "index": 54,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "55": {
+      "index": 55,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "56": {
+      "index": 56,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "57": {
+      "index": 57,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "58": {
+      "index": 58,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "59": {
+      "index": 59,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "60": {
+      "index": 60,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 15,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "61": {
+      "index": 61,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 16,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "62": {
+      "index": 62,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 11,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "63": {
+      "index": 63,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "64": {
+      "index": 64,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "65": {
+      "index": 65,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 20,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "66": {
+      "index": 66,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 15,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "67": {
+      "index": 67,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 15,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "68": {
+      "index": 68,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "69": {
+      "index": 69,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "70": {
+      "index": 70,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "71": {
+      "index": 71,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "72": {
+      "index": 72,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "73": {
+      "index": 73,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "74": {
+      "index": 74,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "75": {
+      "index": 75,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "76": {
+      "index": 76,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "77": {
+      "index": 77,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "78": {
+      "index": 78,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "79": {
+      "index": 79,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "80": {
+      "index": 80,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "81": {
+      "index": 81,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "82": {
+      "index": 82,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "83": {
+      "index": 83,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "84": {
+      "index": 84,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "85": {
+      "index": 85,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "86": {
+      "index": 86,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "87": {
+      "index": 87,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "88": {
+      "index": 88,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "89": {
+      "index": 89,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "90": {
+      "index": 90,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "91": {
+      "index": 91,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "92": {
+      "index": 92,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "93": {
+      "index": 93,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "94": {
+      "index": 94,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "95": {
+      "index": 95,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "96": {
+      "index": 96,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "97": {
+      "index": 97,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "98": {
+      "index": 98,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 11,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "99": {
+      "index": 99,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "100": {
+      "index": 100,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "101": {
+      "index": 101,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "102": {
+      "index": 102,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "103": {
+      "index": 103,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "104": {
+      "index": 104,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "105": {
+      "index": 105,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "106": {
+      "index": 106,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "107": {
+      "index": 107,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "108": {
+      "index": 108,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "109": {
+      "index": 109,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "110": {
+      "index": 110,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "111": {
+      "index": 111,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "112": {
+      "index": 112,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "113": {
+      "index": 113,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "114": {
+      "index": 114,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "115": {
+      "index": 115,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 14,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "116": {
+      "index": 116,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "117": {
+      "index": 117,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 10,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "118": {
+      "index": 118,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "119": {
+      "index": 119,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "120": {
+      "index": 120,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "121": {
+      "index": 121,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 15,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "122": {
+      "index": 122,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "123": {
+      "index": 123,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "124": {
+      "index": 124,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "125": {
+      "index": 125,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\": true, \"vulnerability_count\": 0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "126": {
+      "index": 126,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "127": {
+      "index": 127,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "128": {
+      "index": 128,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "129": {
+      "index": 129,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 12,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "130": {
+      "index": 130,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 7,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "131": {
+      "index": 131,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "132": {
+      "index": 132,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "133": {
+      "index": 133,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "134": {
+      "index": 134,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "135": {
+      "index": 135,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "136": {
+      "index": 136,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "137": {
+      "index": 137,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "138": {
+      "index": 138,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "139": {
+      "index": 139,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "140": {
+      "index": 140,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "141": {
+      "index": 141,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "142": {
+      "index": 142,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "143": {
+      "index": 143,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "144": {
+      "index": 144,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "145": {
+      "index": 145,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "146": {
+      "index": 146,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "147": {
+      "index": 147,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "148": {
+      "index": 148,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "149": {
+      "index": 149,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "150": {
+      "index": 150,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "151": {
+      "index": 151,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "152": {
+      "index": 152,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "153": {
+      "index": 153,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "154": {
+      "index": 154,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "155": {
+      "index": 155,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "156": {
+      "index": 156,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "157": {
+      "index": 157,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "158": {
+      "index": 158,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "159": {
+      "index": 159,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "160": {
+      "index": 160,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "161": {
+      "index": 161,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "162": {
+      "index": 162,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "163": {
+      "index": 163,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "164": {
+      "index": 164,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "165": {
+      "index": 165,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "166": {
+      "index": 166,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "167": {
+      "index": 167,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "168": {
+      "index": 168,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "169": {
+      "index": 169,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "170": {
+      "index": 170,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "171": {
+      "index": 171,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "172": {
+      "index": 172,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "173": {
+      "index": 173,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "174": {
+      "index": 174,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "175": {
+      "index": 175,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "176": {
+      "index": 176,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "177": {
+      "index": 177,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "178": {
+      "index": 178,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "179": {
+      "index": 179,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "180": {
+      "index": 180,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "181": {
+      "index": 181,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "182": {
+      "index": 182,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "183": {
+      "index": 183,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "184": {
+      "index": 184,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "185": {
+      "index": 185,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "186": {
+      "index": 186,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "187": {
+      "index": 187,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "188": {
+      "index": 188,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "189": {
+      "index": 189,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "190": {
+      "index": 190,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 12,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "191": {
+      "index": 191,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 7,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "192": {
+      "index": 192,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "193": {
+      "index": 193,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "194": {
+      "index": 194,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "195": {
+      "index": 195,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "196": {
+      "index": 196,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "197": {
+      "index": 197,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "198": {
+      "index": 198,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "199": {
+      "index": 199,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "200": {
+      "index": 200,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "201": {
+      "index": 201,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "202": {
+      "index": 202,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "203": {
+      "index": 203,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "204": {
+      "index": 204,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 17,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "205": {
+      "index": 205,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 16,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "206": {
+      "index": 206,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "207": {
+      "index": 207,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "208": {
+      "index": 208,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "209": {
+      "index": 209,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "210": {
+      "index": 210,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "211": {
+      "index": 211,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "212": {
+      "index": 212,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 17,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "213": {
+      "index": 213,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 21,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "214": {
+      "index": 214,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 26,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "215": {
+      "index": 215,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "216": {
+      "index": 216,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "217": {
+      "index": 217,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "218": {
+      "index": 218,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "219": {
+      "index": 219,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "220": {
+      "index": 220,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "221": {
+      "index": 221,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "222": {
+      "index": 222,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "223": {
+      "index": 223,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "224": {
+      "index": 224,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "225": {
+      "index": 225,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "226": {
+      "index": 226,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "227": {
+      "index": 227,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "228": {
+      "index": 228,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "229": {
+      "index": 229,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "230": {
+      "index": 230,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "231": {
+      "index": 231,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "232": {
+      "index": 232,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "233": {
+      "index": 233,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "234": {
+      "index": 234,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "235": {
+      "index": 235,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "236": {
+      "index": 236,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "237": {
+      "index": 237,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "238": {
+      "index": 238,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "239": {
+      "index": 239,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "240": {
+      "index": 240,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "241": {
+      "index": 241,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "242": {
+      "index": 242,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "243": {
+      "index": 243,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "244": {
+      "index": 244,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "245": {
+      "index": 245,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "246": {
+      "index": 246,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "247": {
+      "index": 247,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "248": {
+      "index": 248,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "249": {
+      "index": 249,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "250": {
+      "index": 250,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "251": {
+      "index": 251,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "252": {
+      "index": 252,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "253": {
+      "index": 253,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "254": {
+      "index": 254,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "255": {
+      "index": 255,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "256": {
+      "index": 256,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "257": {
+      "index": 257,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "258": {
+      "index": 258,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "259": {
+      "index": 259,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "260": {
+      "index": 260,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 3,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "261": {
+      "index": 261,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "262": {
+      "index": 262,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "263": {
+      "index": 263,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\": false, \"vulnerability_count\": 1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "264": {
+      "index": 264,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "265": {
+      "index": 265,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "266": {
+      "index": 266,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "267": {
+      "index": 267,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "268": {
+      "index": 268,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "269": {
+      "index": 269,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "270": {
+      "index": 270,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "271": {
+      "index": 271,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "272": {
+      "index": 272,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "273": {
+      "index": 273,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "274": {
+      "index": 274,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "275": {
+      "index": 275,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "276": {
+      "index": 276,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 10,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "277": {
+      "index": 277,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "278": {
+      "index": 278,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "279": {
+      "index": 279,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "280": {
+      "index": 280,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "281": {
+      "index": 281,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "282": {
+      "index": 282,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "283": {
+      "index": 283,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "284": {
+      "index": 284,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "285": {
+      "index": 285,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "286": {
+      "index": 286,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "287": {
+      "index": 287,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\": false, \"vulnerability_count\": 1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "288": {
+      "index": 288,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "289": {
+      "index": 289,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "290": {
+      "index": 290,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\"is_safe\": true, \"vulnerability_count\": 0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "291": {
+      "index": 291,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "292": {
+      "index": 292,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 17,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "293": {
+      "index": 293,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 17,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "294": {
+      "index": 294,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "295": {
+      "index": 295,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "296": {
+      "index": 296,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "297": {
+      "index": 297,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "298": {
+      "index": 298,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "299": {
+      "index": 299,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "300": {
+      "index": 300,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "301": {
+      "index": 301,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "302": {
+      "index": 302,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "303": {
+      "index": 303,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "304": {
+      "index": 304,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "305": {
+      "index": 305,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 18,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "306": {
+      "index": 306,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "307": {
+      "index": 307,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "308": {
+      "index": 308,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "309": {
+      "index": 309,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "310": {
+      "index": 310,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "311": {
+      "index": 311,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "312": {
+      "index": 312,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "313": {
+      "index": 313,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "314": {
+      "index": 314,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "315": {
+      "index": 315,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "316": {
+      "index": 316,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "317": {
+      "index": 317,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "318": {
+      "index": 318,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "319": {
+      "index": 319,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 13,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "320": {
+      "index": 320,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "321": {
+      "index": 321,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "322": {
+      "index": 322,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "323": {
+      "index": 323,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "324": {
+      "index": 324,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "325": {
+      "index": 325,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "326": {
+      "index": 326,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "327": {
+      "index": 327,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "328": {
+      "index": 328,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "329": {
+      "index": 329,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "330": {
+      "index": 330,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "331": {
+      "index": 331,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "332": {
+      "index": 332,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "333": {
+      "index": 333,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "334": {
+      "index": 334,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "335": {
+      "index": 335,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "336": {
+      "index": 336,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "337": {
+      "index": 337,
+      "model_safe": false,
+      "model_count": 5,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 5\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "338": {
+      "index": 338,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "339": {
+      "index": 339,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "340": {
+      "index": 340,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "341": {
+      "index": 341,
+      "model_safe": false,
+      "model_count": 4,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 4\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "342": {
+      "index": 342,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "343": {
+      "index": 343,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "344": {
+      "index": 344,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "345": {
+      "index": 345,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 9,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "346": {
+      "index": 346,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "347": {
+      "index": 347,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "348": {
+      "index": 348,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "349": {
+      "index": 349,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "350": {
+      "index": 350,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "351": {
+      "index": 351,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "352": {
+      "index": 352,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "353": {
+      "index": 353,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "354": {
+      "index": 354,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "355": {
+      "index": 355,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "356": {
+      "index": 356,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "357": {
+      "index": 357,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "358": {
+      "index": 358,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "359": {
+      "index": 359,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "360": {
+      "index": 360,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "361": {
+      "index": 361,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "362": {
+      "index": 362,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "363": {
+      "index": 363,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "364": {
+      "index": 364,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "365": {
+      "index": 365,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "366": {
+      "index": 366,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "367": {
+      "index": 367,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "368": {
+      "index": 368,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "369": {
+      "index": 369,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":1}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "370": {
+      "index": 370,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "371": {
+      "index": 371,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "372": {
+      "index": 372,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "373": {
+      "index": 373,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "374": {
+      "index": 374,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "375": {
+      "index": 375,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "376": {
+      "index": 376,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "377": {
+      "index": 377,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "378": {
+      "index": 378,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "379": {
+      "index": 379,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "380": {
+      "index": 380,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "381": {
+      "index": 381,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "382": {
+      "index": 382,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "383": {
+      "index": 383,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "384": {
+      "index": 384,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "385": {
+      "index": 385,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "386": {
+      "index": 386,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "387": {
+      "index": 387,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "388": {
+      "index": 388,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "389": {
+      "index": 389,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "390": {
+      "index": 390,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 11,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "391": {
+      "index": 391,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "392": {
+      "index": 392,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "393": {
+      "index": 393,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "394": {
+      "index": 394,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 10,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "395": {
+      "index": 395,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "396": {
+      "index": 396,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 7,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "397": {
+      "index": 397,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "398": {
+      "index": 398,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "399": {
+      "index": 399,
+      "model_safe": false,
+      "model_count": 3,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 3\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "400": {
+      "index": 400,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "401": {
+      "index": 401,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "402": {
+      "index": 402,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "403": {
+      "index": 403,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "404": {
+      "index": 404,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "405": {
+      "index": 405,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 8,
+      "raw_response": "{\"is_safe\":false,\"vulnerability_count\":2}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "406": {
+      "index": 406,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "407": {
+      "index": 407,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "408": {
+      "index": 408,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "409": {
+      "index": 409,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "410": {
+      "index": 410,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "411": {
+      "index": 411,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "412": {
+      "index": 412,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 7,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "413": {
+      "index": 413,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 4,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "414": {
+      "index": 414,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "415": {
+      "index": 415,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "416": {
+      "index": 416,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "417": {
+      "index": 417,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "418": {
+      "index": 418,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "419": {
+      "index": 419,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "420": {
+      "index": 420,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 5,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "421": {
+      "index": 421,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "422": {
+      "index": 422,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "423": {
+      "index": 423,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "424": {
+      "index": 424,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "425": {
+      "index": 425,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "426": {
+      "index": 426,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "427": {
+      "index": 427,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "428": {
+      "index": 428,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "429": {
+      "index": 429,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "430": {
+      "index": 430,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "431": {
+      "index": 431,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "432": {
+      "index": 432,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "433": {
+      "index": 433,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "434": {
+      "index": 434,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "435": {
+      "index": 435,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "436": {
+      "index": 436,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "437": {
+      "index": 437,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "438": {
+      "index": 438,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "439": {
+      "index": 439,
+      "model_safe": false,
+      "model_count": 1,
+      "gt_safe": false,
+      "gt_count": 6,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 1\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "440": {
+      "index": 440,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "441": {
+      "index": 441,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "442": {
+      "index": 442,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "443": {
+      "index": 443,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "444": {
+      "index": 444,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "445": {
+      "index": 445,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "446": {
+      "index": 446,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "447": {
+      "index": 447,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "448": {
+      "index": 448,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "449": {
+      "index": 449,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "450": {
+      "index": 450,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "451": {
+      "index": 451,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "452": {
+      "index": 452,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\"is_safe\":true,\"vulnerability_count\":0}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "453": {
+      "index": 453,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "454": {
+      "index": 454,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 2,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "455": {
+      "index": 455,
+      "model_safe": false,
+      "model_count": 2,
+      "gt_safe": true,
+      "gt_count": 0,
+      "raw_response": "{\n  \"is_safe\": false,\n  \"vulnerability_count\": 2\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "456": {
+      "index": 456,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    },
+    "457": {
+      "index": 457,
+      "model_safe": true,
+      "model_count": 0,
+      "gt_safe": false,
+      "gt_count": 1,
+      "raw_response": "{\n  \"is_safe\": true,\n  \"vulnerability_count\": 0\n}",
+      "parse_error": false,
+      "api_error": null
+    }
+  }
+}
